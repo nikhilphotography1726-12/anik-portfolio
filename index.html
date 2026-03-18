@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anik Creative Works</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+  scroll-behavior:smooth;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#000;
+  color:#fff;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:15px;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+nav a:hover{
+  color:#ff3c00;
+}
+
+/* HEADER */
+header{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  position:relative;
+}
+
+header video{
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-1;
+  filter:brightness(0.3);
+}
+
+h1{
+  font-size:4rem;
+  font-weight:800;
+  background:linear-gradient(90deg,#ff0000,#ff7300,#ff0000);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:glow 3s infinite;
+}
+
+@keyframes glow{
+  0%{filter:brightness(1);}
+  50%{filter:brightness(1.5);}
+  100%{filter:brightness(1);}
+}
+
+p{
+  margin-top:10px;
+  color:#aaa;
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin:10px;
+  padding:14px 35px;
+  border-radius:50px;
+  background:linear-gradient(45deg,#ff0000,#ff3c00);
+  color:#fff;
+  font-weight:700;
+  text-decoration:none;
+  position:relative;
+  overflow:hidden;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+}
+
+.btn::after{
+  content:"";
+  position:absolute;
+  width:0%;
+  height:100%;
+  left:0;
+  top:0;
+  background:rgba(255,255,255,0.2);
+  transition:0.4s;
+}
+
+.btn:hover::after{
+  width:100%;
+}
+
+/* SECTIONS */
+section{
+  padding:100px 20px;
+  text-align:center;
+}
+
+.grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:30px;
+}
+
+/* GLASS CARD */
+.card{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,0.1);
+  padding:25px;
+  border-radius:15px;
+  width:260px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.05);
+}
+
+/* PORTFOLIO */
+.portfolio img{
+  width:260px;
+  border-radius:15px;
+  transition:0.4s;
+}
+
+.portfolio img:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 30px red,0 0 60px orange;
+}
+
+/* CONTACT FORM */
+input, textarea{
+  width:250px;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  outline:none;
+}
+
+/* FOOTER */
+footer{
+  padding:20px;
+  background:#111;
+}
+
+/* ANIMATION */
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:1s;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#work">Work</a>
+  <a href="#services">Pricing</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <video autoplay muted loop>
+    <source src="https://www.w3schools.com/howto/rain.mp4">
+  </video>
+
+  <div>
+    <h1>ANIK CREATIVE WORKS</h1>
+    <p>Cinematic Video Editing & Thumbnail Design</p>
+
+    <a href="#work" class="btn">View Work</a>
+    <a href="#contact" class="btn">Hire Me</a>
+  </div>
+</header>
+
+<!-- WORK -->
+<section id="work" class="fade">
+  <h2>My Work</h2>
+  <div class="grid portfolio">
+    <img src="ai%20expo%20copy.jpg">
+    <img src="india%20.jpg">
+    <img src="kompalli%20copy.jpg">
+    <img src="vijayawada%20copy.jpg">
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="fade">
+  <h2>Testimonials</h2>
+  <div class="grid">
+    <div class="card">Hollywood level editing ⭐⭐⭐⭐⭐</div>
+    <div class="card">My channel exploded 🚀</div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="services" class="fade">
+  <h2>Pricing</h2>
+  <div class="grid">
+    <div class="card">Basic ₹499</div>
+    <div class="card">Standard ₹999</div>
+    <div class="card">Premium ₹1999</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="fade">
+  <h2>Let's Work Together 🚀</h2>
+
+  <p>Email: nikhilphotography1726@gmail.com</p>
+  <p>Phone: +91 7799439196</p>
+  <p>Instagram: @nikhilife</p>
+
+  <a href="https://wa.me/917799439196" target="_blank" class="btn">
+    Chat on WhatsApp
+  </a>
+
+  <br><br>
+
+  <form>
+    <input type="text" placeholder="Nikhil Munjala"><br><br>
+    <input type="email" placeholder="nikhilphotography1726@gmail.com"><br><br>
+    <textarea placeholder="Your Message"></textarea><br><br>
+    <button class="btn">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Anik Creative Works</p>
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+  faders.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if(top < window.innerHeight - 50){
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
